@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="960" y2="720">
+      <stop stop-color="#D7E4E2"/>
+      <stop offset="1" stop-color="#9BB8B4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#mbg)"/>
+  <circle cx="160" cy="120" r="140" fill="#F4FAF8" opacity=".4"/>
+  <rect x="78" y="78" width="804" height="564" rx="8" stroke="#1F4A46" stroke-opacity=".16"/>
+  <rect x="250" y="180" width="460" height="360" rx="28" fill="#F7FBFA" fill-opacity=".72"/>
+  <g stroke="#1F4A46" stroke-opacity=".2">
+    <path d="M250 270h460M250 360h460M250 450h460"/>
+    <path d="M365 180v360M480 180v360M595 180v360M710 180v360"/>
+  </g>
+  <rect x="278" y="204" width="64" height="44" rx="12" fill="#0B6E6A" opacity=".85"/>
+  <rect x="393" y="294" width="64" height="44" rx="12" fill="#0B6E6A" opacity=".45"/>
+  <rect x="508" y="384" width="64" height="44" rx="12" fill="#0B6E6A" opacity=".65"/>
+  <rect x="623" y="474" width="64" height="44" rx="12" fill="#0B6E6A" opacity=".3"/>
+  <circle cx="720" cy="220" r="18" fill="#C6E07A"/>
+  <text x="80" y="640" fill="#1F4A46" fill-opacity=".7" font-family="Georgia, serif" font-size="18" letter-spacing="4">НАПОМИНАНИЯ</text>
+</svg>
