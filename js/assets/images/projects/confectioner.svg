@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="720">
+      <stop stop-color="#F3E6D8"/>
+      <stop offset="1" stop-color="#C9A48A"/>
+    </linearGradient>
+    <linearGradient id="cake" x1="300" y1="180" x2="660" y2="560">
+      <stop stop-color="#F7F1EA"/>
+      <stop offset="1" stop-color="#E4C8B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#bg)"/>
+  <circle cx="780" cy="90" r="160" fill="#F8F3EC" opacity=".45"/>
+  <circle cx="120" cy="620" r="180" fill="#B07A5C" opacity=".18"/>
+  <rect x="78" y="78" width="804" height="564" rx="8" stroke="#6A4A38" stroke-opacity=".18"/>
+  <path d="M330 470c20-86 86-150 150-150s130 64 150 150" stroke="#6A4A38" stroke-opacity=".35" stroke-width="1.5"/>
+  <ellipse cx="480" cy="478" rx="168" ry="28" fill="#8B5A42" opacity=".35"/>
+  <path d="M328 468h304c8 0 14 8 12 16l-28 92c-4 14-18 24-32 24H376c-14 0-28-10-32-24l-28-92c-2-8 4-16 12-16Z" fill="url(#cake)"/>
+  <path d="M352 430c42-54 92-78 128-78s86 24 128 78" stroke="#8B5A42" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="480" cy="338" r="10" fill="#8B5A42"/>
+  <path d="M480 328c0-22 16-38 16-56" stroke="#8B5A42" stroke-width="3" stroke-linecap="round"/>
+  <text x="80" y="640" fill="#6A4A38" fill-opacity=".7" font-family="Georgia, serif" font-size="18" letter-spacing="4">КОНДИТЕР</text>
+</svg>

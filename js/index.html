@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Тугушева Элина — сайты, боты и digital-проекты с помощью ИИ. Современные цифровые продукты для бизнеса и экспертов."
+    />
+    <meta name="theme-color" content="#0b0f12" />
+    <title>Тугушева Элина — сайты, боты и digital с ИИ</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("elina-theme");
+          if (theme === "light" || theme === "dark") {
+            document.documentElement.setAttribute("data-theme", theme);
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.content = theme === "dark" ? "#0b0f12" : "#E8EEF2";
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <header class="header">
+      <div class="header__inner">
+        <a class="logo" href="#top">ELINA AI STUDIO</a>
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="#help">Услуги</a>
+          <a href="#skills">Навыки</a>
+          <a href="#projects">Проекты</a>
+          <a href="#flow">Путь</a>
+          <a href="#quiz">Квиз</a>
+          <a href="#process">Процесс</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+        <div class="header__actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="Переключить тему"
+          >
+            <span class="theme-toggle__sun" aria-hidden="true">
+              <i data-lucide="sun"></i>
+            </span>
+            <span class="theme-toggle__moon" aria-hidden="true">
+              <i data-lucide="moon"></i>
+            </span>
+          </button>
+          <a class="btn btn--ghost header__cta" href="#contact">Связаться</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Открыть меню"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <a href="#help">Услуги</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#flow">Путь</a>
+        <a href="#quiz">Квиз</a>
+        <a href="#process">Процесс</a>
+        <a href="#contact">Контакты</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero__atmosphere" aria-hidden="true">
+          <div class="hero__grid"></div>
+          <div class="hero__orb hero__orb--a"></div>
+          <div class="hero__orb hero__orb--b"></div>
+          <svg class="hero__nodes" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+            <g stroke="currentColor" stroke-width="1" fill="none">
+              <path class="hero__line" d="M80 120 L220 90 L340 180 L510 140" />
+              <path class="hero__line" d="M160 520 L300 430 L420 470 L560 390" />
+              <path class="hero__line" d="M900 80 L1020 160 L1140 120" />
+            </g>
+            <g fill="currentColor">
+              <circle class="hero__dot" cx="80" cy="120" r="2.5" />
+              <circle class="hero__dot" cx="220" cy="90" r="2.5" />
+              <circle class="hero__dot" cx="340" cy="180" r="2.5" />
+              <circle class="hero__dot" cx="510" cy="140" r="2.5" />
+              <circle class="hero__dot" cx="160" cy="520" r="2.5" />
+              <circle class="hero__dot" cx="300" cy="430" r="2.5" />
+              <circle class="hero__dot" cx="1020" cy="160" r="2.5" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="hero__layout">
+          <figure class="portrait" data-portrait>
+            <div class="portrait__field" aria-hidden="true" data-portrait-field>
+              <span class="portrait__glow"></span>
+              <svg class="portrait__constellation" viewBox="0 0 320 420" fill="none">
+                <g class="portrait__wires" stroke="currentColor" stroke-width="1">
+                  <path d="M42 78 L96 54 L148 92" />
+                  <path d="M250 48 L286 92 L268 148" />
+                  <path d="M28 240 L64 210 L52 168" />
+                  <path d="M278 250 L296 300 L260 338" />
+                  <path d="M88 360 L140 340 L180 372" />
+                </g>
+                <g class="portrait__sparks" fill="currentColor">
+                  <circle cx="42" cy="78" r="2.2" />
+                  <circle cx="96" cy="54" r="1.6" />
+                  <circle cx="148" cy="92" r="2" />
+                  <circle cx="250" cy="48" r="1.8" />
+                  <circle cx="286" cy="92" r="2.4" />
+                  <circle cx="268" cy="148" r="1.5" />
+                  <circle cx="28" cy="240" r="1.8" />
+                  <circle cx="64" cy="210" r="2.1" />
+                  <circle cx="278" cy="250" r="1.7" />
+                  <circle cx="296" cy="300" r="2.2" />
+                  <circle cx="260" cy="338" r="1.6" />
+                  <circle cx="88" cy="360" r="2" />
+                  <circle cx="180" cy="372" r="1.7" />
+                </g>
+              </svg>
+            </div>
+            <div class="portrait__core">
+              <div class="portrait__aura" aria-hidden="true">
+                <span class="portrait__ring"></span>
+                <span class="portrait__offset"></span>
+                <span class="portrait__mark portrait__mark--tl"></span>
+                <span class="portrait__mark portrait__mark--br"></span>
+              </div>
+              <div class="portrait__frame">
+                <img
+                  id="hero-photo"
+                  src="assets/images/elina.jpg"
+                  alt="Тугушева Элина"
+                  width="1203"
+                  height="1600"
+                  fetchpriority="high"
+                />
+                <div class="portrait__fallback" aria-hidden="true">Ваше фото</div>
+              </div>
+              <svg
+                class="portrait__orbit"
+                viewBox="0 0 320 420"
+                aria-hidden="true"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                data-orbit-marquee
+              >
+                <defs>
+                  <!-- Контур снаружи фото, по часовой: верх → право → низ → лево -->
+                  <path
+                    id="portrait-orbit-path"
+                    d="M 34 12
+                       H 286
+                       A 20 20 0 0 1 306 32
+                       V 388
+                       A 22 22 0 0 1 284 410
+                       H 36
+                       A 20 20 0 0 1 14 390
+                       V 32
+                       A 18 18 0 0 1 34 12"
+                  />
+                </defs>
+                <use
+                  class="portrait__orbit-guide"
+                  href="#portrait-orbit-path"
+                  xlink:href="#portrait-orbit-path"
+                  fill="none"
+                />
+                <text class="portrait__orbit-text">
+                  <textPath
+                    href="#portrait-orbit-path"
+                    xlink:href="#portrait-orbit-path"
+                    startOffset="0"
+                    data-orbit-text
+                  >
+                    AI · WEB · BOT · IDEA ·
+                  </textPath>
+                </text>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="hero__copy">
+            <div class="hero__brand">
+              <p class="hero__brand-name">ELINA AI STUDIO</p>
+              <p class="hero__brand-tag">Сайты • Боты • ИИ • Digital</p>
+            </div>
+            <h1>Тугушева Элина</h1>
+            <p class="hero__accent" aria-live="polite">
+              <span class="hero__rotator" data-rotator>
+                <span class="hero__rotator-word is-active">САЙТЫ</span>
+                <span class="hero__rotator-word">БОТЫ</span>
+                <span class="hero__rotator-word">AI-ПРОЕКТЫ</span>
+                <span class="hero__rotator-word">АВТОМАТИЗАЦИИ</span>
+              </span>
+            </p>
+            <p class="hero__lead">
+              Создаю сайты, ботов и digital-проекты с помощью ИИ
+            </p>
+            <p class="hero__text">
+              Помогаю бизнесу и экспертам запускать современные цифровые продукты
+              быстрее и проще.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projects">Посмотреть проекты</a>
+              <a class="btn btn--ghost" href="#contact">Связаться со мной</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="help">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Услуги</p>
+            <h2>Создаю digital-решения под задачу</h2>
+          </header>
+
+          <div class="services">
+            <article class="service reveal">
+              <span class="service__icon" aria-hidden="true">
+                <i data-lucide="monitor"></i>
+              </span>
+              <h3>Сайты</h3>
+              <p>Современные сайты-визитки, лендинги и небольшие веб-приложения.</p>
+            </article>
+            <article class="service reveal">
+              <span class="service__icon" aria-hidden="true">
+                <i data-lucide="message-circle"></i>
+              </span>
+              <h3>Боты</h3>
+              <p>Telegram и VK-боты для общения с клиентами, заявок и автоматизации.</p>
+            </article>
+            <article class="service reveal">
+              <span class="service__icon" aria-hidden="true">
+                <i data-lucide="sparkles"></i>
+              </span>
+              <h3>ИИ-интеграции</h3>
+              <p>Добавление AI-функций, чат-ботов и интеллектуальных инструментов в проекты.</p>
+            </article>
+            <article class="service reveal">
+              <span class="service__icon" aria-hidden="true">
+                <i data-lucide="workflow"></i>
+              </span>
+              <h3>Digital-проекты</h3>
+              <p>Работа с интерфейсами, логикой, пользовательскими сценариями и автоматизацией.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--skills" id="skills">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Компетенции</p>
+            <h2>Навыки</h2>
+          </header>
+          <ol class="skills">
+            <li class="reveal"><span>01</span>создание сайтов</li>
+            <li class="reveal"><span>02</span>HTML / CSS / JavaScript</li>
+            <li class="reveal"><span>03</span>разработка Telegram / VK-ботов</li>
+            <li class="reveal"><span>04</span>интеграция ИИ</li>
+            <li class="reveal"><span>05</span>работа с API</li>
+            <li class="reveal"><span>06</span>проектирование интерфейсов</li>
+            <li class="reveal"><span>07</span>логика веб-приложений</li>
+            <li class="reveal"><span>08</span>автоматизация процессов</li>
+            <li class="reveal"><span>09</span>digital-проекты с AI-инструментами</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Портфолио</p>
+            <h2>Проекты</h2>
+          </header>
+          <div class="projects" data-projects></div>
+        </div>
+      </section>
+
+      <section class="section section--flow" id="flow">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Путь</p>
+            <h2>Из идеи → в готовый проект</h2>
+          </header>
+
+          <ol class="flow" data-flow>
+            <li class="flow__step" style="--i: 0">
+              <span class="flow__mark" aria-hidden="true">
+                <i data-lucide="lightbulb"></i>
+              </span>
+              <strong>Идея</strong>
+              <span class="flow__hint">Запрос и цель</span>
+            </li>
+            <li class="flow__bridge" aria-hidden="true" style="--i: 1">
+              <span class="flow__line"></span>
+              <span class="flow__pulse"></span>
+            </li>
+            <li class="flow__step" style="--i: 2">
+              <span class="flow__mark" aria-hidden="true">
+                <i data-lucide="sparkles"></i>
+              </span>
+              <strong>AI</strong>
+              <span class="flow__hint">Анализ и концепция</span>
+            </li>
+            <li class="flow__bridge" aria-hidden="true" style="--i: 3">
+              <span class="flow__line"></span>
+              <span class="flow__pulse"></span>
+            </li>
+            <li class="flow__step" style="--i: 4">
+              <span class="flow__mark" aria-hidden="true">
+                <i data-lucide="code-2"></i>
+              </span>
+              <strong>Разработка</strong>
+              <span class="flow__hint">Сборка и тесты</span>
+            </li>
+            <li class="flow__bridge" aria-hidden="true" style="--i: 5">
+              <span class="flow__line"></span>
+              <span class="flow__pulse"></span>
+            </li>
+            <li class="flow__step" style="--i: 6">
+              <span class="flow__mark" aria-hidden="true">
+                <i data-lucide="rocket"></i>
+              </span>
+              <strong>Результат</strong>
+              <span class="flow__hint">Запуск проекта</span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="process">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Подход</p>
+            <h2>Как я работаю</h2>
+          </header>
+          <ol class="steps">
+            <li class="reveal">
+              <span>01</span>
+              <strong>Обсуждаем задачу</strong>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <strong>Продумываем решение</strong>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <strong>Создаем и тестируем</strong>
+            </li>
+            <li class="reveal">
+              <span>04</span>
+              <strong>Запускаем проект</strong>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--quiz" id="quiz">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Подбор</p>
+            <h2>Какой digital-проект вам нужен?</h2>
+          </header>
+
+          <div class="quiz reveal" data-quiz>
+            <div class="quiz__progress" aria-hidden="true">
+              <span class="quiz__bar" data-quiz-bar></span>
+            </div>
+            <p class="quiz__meta" data-quiz-meta>Вопрос 1 из 2</p>
+
+            <div class="quiz__panel is-active" data-quiz-step="need" role="group" aria-labelledby="quiz-q1">
+              <h3 id="quiz-q1" class="quiz__question">Что вам нужно?</h3>
+              <div class="quiz__options">
+                <button class="quiz__option" type="button" data-quiz-choice="need" data-value="site" data-label="Сайт">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="monitor"></i></span>
+                  <span>Сайт</span>
+                </button>
+                <button class="quiz__option" type="button" data-quiz-choice="need" data-value="bot" data-label="Бот">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="message-circle"></i></span>
+                  <span>Бот</span>
+                </button>
+                <button class="quiz__option" type="button" data-quiz-choice="need" data-value="ai" data-label="AI">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="sparkles"></i></span>
+                  <span>AI</span>
+                </button>
+                <button class="quiz__option" type="button" data-quiz-choice="need" data-value="auto" data-label="Автоматизация">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="workflow"></i></span>
+                  <span>Автоматизация</span>
+                </button>
+                <button class="quiz__option" type="button" data-quiz-choice="need" data-value="unsure" data-label="Пока не знаю">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="circle-help"></i></span>
+                  <span>Пока не знаю</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="quiz__panel" data-quiz-step="audience" hidden role="group" aria-labelledby="quiz-q2">
+              <h3 id="quiz-q2" class="quiz__question">Для кого проект?</h3>
+              <div class="quiz__options">
+                <button class="quiz__option" type="button" data-quiz-choice="audience" data-value="business" data-label="Бизнес">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="briefcase"></i></span>
+                  <span>Бизнес</span>
+                </button>
+                <button class="quiz__option" type="button" data-quiz-choice="audience" data-value="expert" data-label="Эксперт">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="user-round"></i></span>
+                  <span>Эксперт</span>
+                </button>
+                <button class="quiz__option" type="button" data-quiz-choice="audience" data-value="creative" data-label="Творческий проект">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="palette"></i></span>
+                  <span>Творческий проект</span>
+                </button>
+                <button class="quiz__option" type="button" data-quiz-choice="audience" data-value="startup" data-label="Новый проект">
+                  <span class="quiz__icon" aria-hidden="true"><i data-lucide="rocket"></i></span>
+                  <span>Новый проект</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="quiz__panel quiz__panel--result" data-quiz-step="result" hidden>
+              <div class="quiz__result">
+                <p class="quiz__result-eyebrow">Готово</p>
+                <h3 class="quiz__result-title">
+                  <span class="quiz__result-icon" aria-hidden="true"><i data-lucide="rocket"></i></span>
+                  Ваш digital-проект готов к обсуждению
+                </h3>
+                <p class="quiz__result-summary" data-quiz-summary></p>
+                <div class="quiz__result-actions">
+                  <a class="btn btn--primary" data-write-link data-quiz-discuss href="https://t.me/your_username" target="_blank" rel="noopener noreferrer">
+                    Обсудить проект
+                  </a>
+                  <button class="btn btn--ghost" type="button" data-quiz-restart>Пройти ещё раз</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="cta">
+        <div class="container cta__inner reveal">
+          <h2>Есть идея для digital-проекта?</h2>
+          <p>
+            Расскажите о своей задаче — вместе придумаем простое и эффективное
+            решение.
+          </p>
+          <a class="btn btn--primary" data-write-link href="https://t.me/your_username" target="_blank" rel="noopener noreferrer">
+            Написать мне
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="eyebrow">Контакты</p>
+            <h2>Связаться со мной</h2>
+          </header>
+          <div class="contacts" data-contacts></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© 2026 Тугушева Элина</p>
+        <p>Сайты • Боты • ИИ • Digital</p>
+      </div>
+    </footer>
+
+    <div class="assistant" data-assistant>
+      <div
+        class="assistant__panel"
+        id="assistant-panel"
+        hidden
+        role="dialog"
+        aria-labelledby="assistant-title"
+        aria-modal="false"
+      >
+        <header class="assistant__head">
+          <p class="assistant__title" id="assistant-title">
+            <span class="assistant__title-icon" aria-hidden="true"><i data-lucide="message-circle"></i></span>
+            AI-помощник Элины
+          </p>
+          <button
+            class="assistant__close"
+            type="button"
+            data-assistant-close
+            aria-label="Закрыть помощника"
+          >
+            <i data-lucide="x"></i>
+          </button>
+        </header>
+        <div class="assistant__thread" data-assistant-thread></div>
+        <div class="assistant__quick" data-assistant-quick>
+          <button type="button" data-assistant-intent="site">Мне нужен сайт</button>
+          <button type="button" data-assistant-intent="bot">Мне нужен бот</button>
+          <button type="button" data-assistant-intent="ai">Хочу AI</button>
+          <button type="button" data-assistant-intent="unsure">Не знаю, что выбрать</button>
+        </div>
+        <form class="assistant__form" data-assistant-form>
+          <label class="sr-only" for="assistant-input">Сообщение помощнику</label>
+          <input
+            id="assistant-input"
+            type="text"
+            name="message"
+            autocomplete="off"
+            maxlength="400"
+            placeholder="Или напишите свой вопрос…"
+            data-assistant-input
+          />
+          <button class="assistant__send" type="submit" aria-label="Отправить">
+            <i data-lucide="send"></i>
+          </button>
+        </form>
+      </div>
+      <button
+        class="assistant__toggle"
+        type="button"
+        data-assistant-toggle
+        aria-expanded="false"
+        aria-controls="assistant-panel"
+      >
+        <span class="assistant__toggle-icon" aria-hidden="true"><i data-lucide="message-circle"></i></span>
+        <span class="assistant__toggle-label">AI-помощник Элины</span>
+      </button>
+    </div>
+
+    <script src="js/lucide.min.js"></script>
+    <script src="js/site-data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/ai-assistant.js"></script>
+  </body>
+</html>
